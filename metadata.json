@@ -1,0 +1,9 @@
+{
+  "name": "Android Video Downloader & Organizer",
+  "description": "An Android application simulator and companion manager to parse, download, and automatically categorize Bilibili, Douyin, Xiaohongshu, and YouTube video links.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
